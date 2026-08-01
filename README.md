@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Deep Learning and NLP**
 
--  All of my projects are available at [https://aanchals-showcase.lovable.app/](https://aanchals-showcase.lovable.app/)
+-  All of my projects are available at [https://aanchals-showcase.lovabl.app/](https://aanchals-showcase.lovable.app/)
 
 - 📫 How to reach me **aanchalrana0106@gmail.com**
 
