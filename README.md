@@ -10,6 +10,19 @@
 </p>
 
 ---
+### 🏆 Achievements & Honors
+
+| Event / Recognition | Milestone |
+| :--- | :--- |
+| **HackThe Future: Earth Edition Hackathon** | 🥇 **Winner** among **40+ teams** |
+| **AWS x IGDTUW Cloud Club Hackathon** | 🥇 **Winner** among **15+ teams** |
+| **Microsoft x IGDTUW Gen-AI** | 🥇 **Winner** among **30+ candidates** |
+| **Prime Minister’s Scholarship Scheme (Merit-Based)** | 🎓 Selected among **2,500 nationwide** (`₹36,000/yr` for 3 years) |
+| **UKSEE (Uttarakhand State Entrance Exam)** | 🏅 **Rank 01** for Lateral Entry in B.Tech |
+| **Enactus Startup Challenge 2025** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
+| **TVS Credit E.P.I.C 8.0 IT Challenge '26** | ⚡ **Semi-Finalist** among **60,000+ candidates** |
+| **Smart India Hackathon '24 & '25** | 🔥 Won IGDTUW Internal Round **Twice (2×)** among **70+ teams** |
+---
 
 ### ⚡ About Me
 
@@ -17,7 +30,6 @@
 
 - 💻 Passionate about **Software Development**, engineering fast, scalable & user-centric applications
 - 🧠 Currently exploring **Deep Learning & Natural Language Processing (NLP)**
-- 🚀 Featured Build: **[HunarSetu](https://github.com/Aanchal33Rana/HunarSethu)** — Voice-first, offline-first AI learning-to-livelihood PWA & Android app
 - 💼 All projects live at **[aanchals-showcase.lovable.app](https://aanchals-showcase.lovable.app/)**
 - 📫 Reach me at **aanchalrana0106@gmail.com**
 
@@ -25,30 +37,15 @@
 
 ---
 
-### 🏆 Achievements & Honors
-
-| Event / Recognition | Milestone |
-| :--- | :--- |
-| **HackThe Future: Earth Edition Hackathon** | 🥇 **Winner** among **30+ teams** |
-| **AWS x IGDTUW Cloud Club Hackathon** | 🥇 **Winner** among **15+ teams** |
-| **Microsoft x IGDTUW Gen-AI** | 🥇 **Winner** among **30+ candidates** |
-| **Smart India Hackathon '24 & '25** | 🔥 Won IGDTUW Internal Round **Twice (2×)** among **70+ teams** |
-| **Enactus Startup Challenge 2025** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
-| **TVS Credit E.P.I.C 8.0 IT Challenge '26** | ⚡ **Semi-Finalist** among **60,000+ candidates** |
-| **Prime Minister’s Scholarship Scheme (Merit-Based)** | 🎓 Selected among **2,500 nationwide** (`₹36,000/yr` for 3 years) |
-| **UKSEE (Uttarakhand State Entrance Exam)** | 🏅 **Rank 01** for Lateral Entry in B.Tech |
-
----
-
 ### 🛠️ Tech Stack
 
 | Domain | Skills & Tools |
 | :--- | :--- |
-| **Languages** | `Python` · `JavaScript` · `C` · `C++` · `Java` · `HTML5` · `CSS3` |
+| **Languages** | `Python` · `C++` · `HTML5` · `CSS3` |
 | **Frontend & UI** | `React` · `Tailwind CSS` · `Bootstrap` · `Figma` |
-| **Backend & DB** | `FastAPI` · `REST APIs` · `MySQL` · `SQLite` |
+| **Backend & DB** | `FastAPI` · `MySQL` · `SQLite` |
 | **ML & Data** | `TensorFlow` · `Scikit-learn` · `Pandas` · `Seaborn` · `NLP` |
-| **Tools** | `Git` · `GitHub` · `VS Code` · `PWABuilder` |
+| **Tools** | `Git` · `GitHub` · `VS Code` · `PWABuilder` . `Docker`|
 
 ---
 
