@@ -22,6 +22,7 @@
 | **Enactus Startup Challenge 2025** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
 | **TVS Credit E.P.I.C 8.0 IT Challenge '26** | ⚡ **Semi-Finalist** among **60,000+ candidates** |
 | **Smart India Hackathon '24 & '25** | 🔥 Won IGDTUW Internal Round **Twice (2×)** among **70+ teams** |
+| **E-Track - Maruti Suzuki XCELerate 2026**  | ⚡ **Semi-Finalist** among premier engineering campuses nationwide |
 ---
 
 ### ⚡ About Me
