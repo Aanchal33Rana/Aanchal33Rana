@@ -19,10 +19,10 @@
 | **Microsoft x IGDTUW Gen-AI** | 🥇 **Winner** among **30+ candidates** |
 | **Prime Minister’s Scholarship Scheme (Merit-Based)** | 🎓 Selected among **2,500 nationwide** (`₹36,000/yr` for 3 years) |
 | **UKSEE (Uttarakhand State Entrance Exam)** | 🏅 **Rank 01** for Lateral Entry in B.Tech |
-| **Enactus Startup Challenge 2025** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
+| **Enactus Startup Challenge '25** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
 | **TVS Credit E.P.I.C 8.0 IT Challenge '26** | ⚡ **Semi-Finalist** among **60,000+ candidates** |
 | **Smart India Hackathon '24 & '25** | 🔥 Won IGDTUW Internal Round **Twice (2×)** among **70+ teams** |
-| **E-Track - Maruti Suzuki XCELerate 2026**  | ⚡ **Semi-Finalist** among premier engineering campuses nationwide |
+| **E-Track - Maruti Suzuki XCELerate '26**  | ⚡ **Semi-Finalist** among premier engineering campuses nationwide |
 ---
 
 ### ⚡ About Me
