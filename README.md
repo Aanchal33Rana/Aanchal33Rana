@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" alt="Aanchal Rana Cyberpunk Banner" width="100%" />
+  <img src="./banner.gif?v=4" alt="Aanchal Rana Cute Cyberpunk Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -13,11 +13,11 @@
 
 ### ⚡ About Me
 
-<img align="right" width="300" src="./coder.gif" alt="Cyberpunk Terminal Animation" />
+<img align="right" width="300" src="./coder.gif?v=4" alt="Cyberpunk Terminal Animation" />
 
 - 💻 Passionate about **Software Development**, engineering fast, scalable & user-centric applications
 - 🧠 Currently exploring **Deep Learning & Natural Language Processing (NLP)**
-- 🚀 Featured Build: **[HunarSetu](https://github.com/Aanchal33Rana/HunarSethu)** — Voice-first, offline-first AI learning-to-livelihood PWA & Android app
+- 🚀 Featured Build: **[HunarSetu](https://github.com/Aanchal33Rana/HunarSethu)** — Voice-first, offline-first AI learning-to-livelihood PWA & Android app *(All-India Citi Hackathon 1st Runner-Up)*
 - 💼 All projects live at **[aanchals-showcase.lovable.app](https://aanchals-showcase.lovable.app/)**
 - 📫 Reach me at **aanchalrana0106@gmail.com**
 
@@ -27,29 +27,17 @@
 
 ### 🏆 Achievements & Honors
 
-| Event / Recognition | Milestone |
-| :--- | :--- |
-| **All-India Citi Hackathon** | 🥈 **1st Runner-Up** (National Level — **[HunarSetu](https://github.com/Aanchal33Rana/HunarSethu)**) |
-| **HackThe Future: Earth Edition Hackathon** | 🥇 **Winner** among **30+ teams** |
-| **AWS x IGDTUW Cloud Club Hackathon** | 🥇 **Winner** among **15+ teams** |
-| **Microsoft x IGDTUW Gen-AI** | 🥇 **Winner** among **30+ candidates** |
-| **Smart India Hackathon '24 & '25** | 🔥 Won IGDTUW Internal Round **Twice (2×)** among **70+ teams** |
-| **Enactus Startup Challenge 2025** | 🚀 **National Finalist** (impactful technical business model) among **1,600+ teams** |
-| **TVS Credit E.P.I.C 8.0 IT Challenge '26** | ⚡ **Semi-Finalist** among **60,000+ candidates** |
-| **Prime Minister’s Scholarship Scheme (Merit-Based)** | 🎓 Selected among **2,500 nationwide** (`₹36,000/yr` for 3 years) |
-| **UKSEE (Uttarakhand State Entrance Exam)** | 🏅 **Rank 01** for Lateral Entry in B.Tech |
+<p align="center">
+  <img src="./achievements.png?v=4" alt="Achievements & Honors" width="100%" />
+</p>
 
 ---
 
 ### 🛠️ Tech Stack
 
-| Domain | Skills & Tools |
-| :--- | :--- |
-| **Languages** | `Python` · `JavaScript` · `C` · `C++` · `Java` · `HTML5` · `CSS3` |
-| **Frontend & UI** | `React` · `Tailwind CSS` · `Bootstrap` · `Figma` |
-| **Backend & DB** | `FastAPI` · `REST APIs` · `MySQL` · `SQLite` |
-| **ML & Data** | `TensorFlow` · `Scikit-learn` · `Pandas` · `Seaborn` · `NLP` |
-| **Tools** | `Git` · `GitHub` · `VS Code` · `PWABuilder` |
+<p align="center">
+  <img src="./techstack.png?v=4" alt="Tech Stack & Toolkit" width="100%" />
+</p>
 
 ---
 
