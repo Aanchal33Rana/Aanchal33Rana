@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aanchals-showcase.lovable.app/"><strong>🌐 Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://aanchals-showcase.vercel.app/"><strong>🌐 Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="mailto:aanchalrana0106@gmail.com"><strong>📧 aanchalrana0106@gmail.com</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/aanchal-rana-b26677275/"><strong>💼 LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="https://dribbble.com/77rana"><strong>🎨 Dribbble</strong></a>
